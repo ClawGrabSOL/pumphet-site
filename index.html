@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>PumphetFun — The Oracle of Pump.fun</title>
+<meta name="description" content="Tag @PumphetFun under any tweet to instantly create a prediction market. YES or NO. The crowd makes the odds. Winners split the pool." />
+<link rel="icon" type="image/png" href="assets/favicon.png" />
+<link rel="apple-touch-icon" href="assets/favicon.png" />
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="bg-stars" aria-hidden="true"></div>
+
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="#top">
+        <img class="brand-logo" src="assets/logo.png" alt="Pumphet" />
+        <span class="brand-name">Pumphet<span class="brand-suffix">Fun</span></span>
+      </a>
+      <nav class="nav">
+        <a href="#how">How it works</a>
+        <a href="#markets">Markets</a>
+        <a href="#why">Why</a>
+        <a href="#faq">FAQ</a>
+      </nav>
+      <div class="topbar-cta">
+        <a class="btn btn-ghost" href="https://x.com/PumphetFun" target="_blank" rel="noopener">@PumphetFun</a>
+        <a class="btn btn-primary" href="https://x.com/intent/tweet?text=%40PumphetFun%20" target="_blank" rel="noopener">Ask the Oracle</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- HERO -->
+    <section class="hero">
+      <div class="hero-inner">
+        <div class="hero-tag">
+          <span class="dot pulse"></span>
+          <span>LIVE · 5 markets resolving every 2 minutes</span>
+        </div>
+        <h1 class="hero-title">
+          The Oracle<br/>
+          of <span class="hl">Pump.fun</span>
+        </h1>
+        <p class="hero-sub">
+          Tag <a href="https://x.com/PumphetFun" target="_blank" rel="noopener">@PumphetFun</a> under any tweet.
+          Pumphet instantly turns it into a YES/NO prediction market —
+          live odds, a pool, a timer, and a payout when the result lands.
+        </p>
+        <div class="hero-cta">
+          <a class="btn btn-primary btn-lg" href="https://x.com/intent/tweet?text=%40PumphetFun%20Will%20%24PUMP%20hit%20%241B%20before%20July%3F" target="_blank" rel="noopener">
+            Ask a question on X
+          </a>
+          <a class="btn btn-ghost btn-lg" href="#how">See how it works</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat">
+            <div class="stat-num">5</div>
+            <div class="stat-lbl">Markets / 2 min</div>
+          </div>
+          <div class="stat">
+            <div class="stat-num">YES/NO</div>
+            <div class="stat-lbl">Binary outcomes</div>
+          </div>
+          <div class="stat">
+            <div class="stat-num">Auto</div>
+            <div class="stat-lbl">Payouts on-chain</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="orb-stage" aria-hidden="true">
+        <div class="orb-glow"></div>
+        <img class="orb" src="assets/logo.png" alt="" />
+        <span class="sparkle s1"></span>
+        <span class="sparkle s2"></span>
+        <span class="sparkle s3"></span>
+      </div>
+    </section>
+
+    <!-- HOW IT WORKS -->
+    <section id="how" class="how">
+      <div class="section-head center">
+        <h2>How It Works</h2>
+        <p class="section-sub">From tweet to payout in six steps.</p>
+      </div>
+
+      <div class="steps">
+        <article class="step">
+          <div class="step-n">01</div>
+          <h3>Ask a Question</h3>
+          <p>Tag <code>@PumphetFun</code> under any tweet.</p>
+          <div class="tweet-mini">
+            <div class="tweet-handle">@you</div>
+            <div class="tweet-body">@PumphetFun Will <strong>$PUMP</strong> hit <strong>$1B</strong> before July?</div>
+          </div>
+        </article>
+
+        <article class="step">
+          <div class="step-n">02</div>
+          <h3>Market Created</h3>
+          <p>Pumphet instantly spins up a binary market with its own page, odds, timer, and pool.</p>
+          <div class="mini-market">
+            <div class="mm-q">Will $PUMP hit $1B before July?</div>
+            <div class="mm-bar"><span class="mm-yes" style="width:62%"></span></div>
+            <div class="mm-meta"><span>YES 62%</span><span>NO 38%</span></div>
+          </div>
+        </article>
+
+        <article class="step">
+          <div class="step-n">03</div>
+          <h3>Pick a Side</h3>
+          <p>Back YES or NO with crypto. The bigger the bet, the bigger the conviction.</p>
+          <div class="side-pick">
+            <button class="side yes" type="button">YES</button>
+            <button class="side no" type="button">NO</button>
+          </div>
+        </article>
+
+        <article class="step">
+          <div class="step-n">04</div>
+          <h3>Odds Move Live</h3>
+          <p>Every new bet re-prices the market. The crowd creates the odds.</p>
+          <div class="ticker">
+            <div class="tick"><span>YES</span><strong id="step-yes">67%</strong></div>
+            <div class="tick"><span>NO</span><strong id="step-no">33%</strong></div>
+            <div class="tick"><span>Pool</span><strong id="step-pool">$12,482</strong></div>
+          </div>
+        </article>
+
+        <article class="step">
+          <div class="step-n">05</div>
+          <h3>Event Ends</h3>
+          <p>When the deadline arrives, Pumphet checks the result. YES or NO. No ambiguity.</p>
+          <div class="resolve">
+            <span class="resolve-q">Did $PUMP hit $1B?</span>
+            <span class="resolve-ans">YES</span>
+          </div>
+        </article>
+
+        <article class="step">
+          <div class="step-n">06</div>
+          <h3>Winners Get Paid</h3>
+          <p>The winning side splits the pool automatically.</p>
+          <ul class="zero-list">
+            <li>No forms</li>
+            <li>No claims</li>
+            <li>No middlemen</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <!-- LIVE / EXAMPLE MARKETS -->
+    <section id="markets" class="markets">
+      <div class="section-head">
+        <div>
+          <h2>Live Markets</h2>
+          <p class="section-sub">5 fresh draws every 2 minutes. Real markets resolve on tweet.</p>
+        </div>
+        <div class="cycle-pill">
+          <span class="dot pulse"></span>
+          <span>Next draw in <strong id="next-cycle">--:--</strong></span>
+        </div>
+      </div>
+
+      <div class="market-grid" id="market-grid"></div>
+    </section>
+
+    <!-- WHY -->
+    <section id="why" class="why">
+      <div class="section-head center">
+        <h2>Why Pumphet Exists</h2>
+      </div>
+      <div class="why-card">
+        <p class="why-lead">Crypto is built on predictions.</p>
+        <div class="why-list">
+          <div class="why-item">"This coin will moon."</div>
+          <div class="why-item">"Bitcoin to $200k."</div>
+          <div class="why-item">"Pump.fun launches a token."</div>
+          <div class="why-item">"This graduates today."</div>
+        </div>
+        <p class="why-tag">Pumphet turns every prediction into a market <br/>and every opinion into <span class="hl">odds</span>.</p>
+      </div>
+    </section>
+
+    <!-- TAGLINES -->
+    <section class="taglines">
+      <div class="tag-row">
+        <span class="tag-chip">The Oracle of Pump.fun</span>
+        <span class="tag-chip">Turn Opinions Into Odds</span>
+        <span class="tag-chip">Ask The Oracle</span>
+        <span class="tag-chip">Every Prediction Has A Price</span>
+        <span class="tag-chip">The Market Knows</span>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section id="faq" class="faq">
+      <div class="section-head center">
+        <h2>FAQ</h2>
+      </div>
+      <div class="faq-list">
+        <details>
+          <summary>How do I create a market?</summary>
+          <p>Tag <a href="https://x.com/PumphetFun" target="_blank" rel="noopener">@PumphetFun</a> under any tweet with a yes-or-no question. Pumphet replies with the market link, odds, timer, and pool.</p>
+        </details>
+        <details>
+          <summary>What can I predict?</summary>
+          <p>Anything binary. Pump.fun token graduations, $SOL / $BTC / $ETH price levels, memecoin milestones, "will this tweet hit 1k likes," whatever. If it has a clear yes/no answer, it's a market.</p>
+        </details>
+        <details>
+          <summary>How are markets resolved?</summary>
+          <p>Pumphet pulls the result from on-chain data, price feeds, or the original tweet's outcome at the deadline. Resolution is automatic — no claim, no form.</p>
+        </details>
+        <details>
+          <summary>How do I get paid?</summary>
+          <p>Winners get their share of the pool sent directly to their wallet the second the market closes. The pool is split proportional to your stake on the winning side.</p>
+        </details>
+        <details>
+          <summary>Why 5 draws every 2 minutes?</summary>
+          <p>Short cycles keep predictions fast and exciting. Each draw is a new market that closes on its own timer — you're never waiting around for action.</p>
+        </details>
+      </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="cta">
+      <div class="cta-card">
+        <h2>Tag <span class="hl">@PumphetFun</span>.<br/>Ask Anything.</h2>
+        <p>The Oracle is online. Markets open the moment you ask.</p>
+        <a class="btn btn-primary btn-lg" href="https://x.com/intent/tweet?text=%40PumphetFun%20" target="_blank" rel="noopener">
+          Ask on X
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <img class="brand-logo" src="assets/logo.png" alt="Pumphet" />
+        <span class="brand-name">Pumphet<span class="brand-suffix">Fun</span></span>
+      </div>
+      <div class="footer-links">
+        <a href="#how">How it works</a>
+        <a href="#markets">Markets</a>
+        <a href="#why">Why</a>
+        <a href="#faq">FAQ</a>
+        <a href="https://x.com/PumphetFun" target="_blank" rel="noopener">X</a>
+      </div>
+      <p class="footer-disc">Pumphet is a parody prediction market. Not financial advice. Markets are inherently risky. DYOR.</p>
+    </div>
+  </footer>
+
+  <div id="toast" class="toast"></div>
+  <script src="app.js"></script>
+</body>
+</html>
